@@ -13,9 +13,8 @@ I'm a Computer Science student who enjoys building practical web projects and im
 ---
 
 ## 📌 Projects
-- **ShopSift** – Shopping aggregator for comparing products across platforms  
-- **ExploreIndia** – Travel guide with maps integration  
-- **SupportNet** – Platform connecting students with mentors  
+- **SupportNet** – Platform connecting students with mentors
+- **SkillSwap** - Web platform enabling users to share, learn, and exchange skills through structured peer interactions
 - **Network Traffic Dashboard** – Visualizing Wireshark data using Python  
 
 ---
